@@ -14,11 +14,11 @@ public static class ProjectEndpoints
     {
         RouteGroupBuilder projectGroup = endpoints.MapGroup("/projects").WithTags("Projects");
 
-        projectGroup.MapCreateProjectEndpoint();
+        projectGroup.MapCreateProjectEndpoint().RequireAuthorization("CanEdit");
         projectGroup.MapGetProjectEndpoint();
         projectGroup.MapGetProjectsEndpoint();
-        projectGroup.MapUpdateProjectEndpoint();
-        projectGroup.MapDeleteProjectEndpoint();
+        projectGroup.MapUpdateProjectEndpoint().RequireAuthorization("CanEdit");
+        projectGroup.MapDeleteProjectEndpoint().RequireAuthorization("CanEdit");
 
 
 

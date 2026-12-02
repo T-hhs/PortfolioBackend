@@ -14,11 +14,11 @@ public static class BlogEndpoints
     {
         RouteGroupBuilder blogGroup = endpoints.MapGroup("/blogs").WithTags("Blogs");
 
-        blogGroup.MapCreateBlogEndpoint();
+        blogGroup.MapCreateBlogEndpoint().RequireAuthorization("CanEdit");
         blogGroup.MapGetBlogEndpoint();
         blogGroup.MapGetBlogsEndpoint();
-        blogGroup.MapUpdateBlogEndpoint();
-        blogGroup.MapDeleteBlogEndpoint();
+        blogGroup.MapUpdateBlogEndpoint().RequireAuthorization("CanEdit");
+        blogGroup.MapDeleteBlogEndpoint().RequireAuthorization("CanEdit");
 
 
 

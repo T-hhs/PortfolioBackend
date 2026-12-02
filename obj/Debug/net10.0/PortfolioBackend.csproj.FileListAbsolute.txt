@@ -123,3 +123,5 @@ C:\Users\tijke\OneDrive\Documents\HBO-ICT\SE3\WPFW\Backend\PortfolioBackend\obj\
 C:\Users\tijke\OneDrive\Documents\HBO-ICT\SE3\WPFW\Backend\PortfolioBackend\obj\Debug\net10.0\PortfolioBackend.pdb
 C:\Users\tijke\OneDrive\Documents\HBO-ICT\SE3\WPFW\Backend\PortfolioBackend\obj\Debug\net10.0\PortfolioBackend.genruntimeconfig.cache
 C:\Users\tijke\OneDrive\Documents\HBO-ICT\SE3\WPFW\Backend\PortfolioBackend\obj\Debug\net10.0\ref\PortfolioBackend.dll
+C:\Users\tijke\OneDrive\Documents\HBO-ICT\SE3\WPFW\Backend\PortfolioBackend\obj\Debug\net10.0\PortfolioBackend.sourcelink.json
+C:\Users\tijke\OneDrive\Documents\HBO-ICT\SE3\WPFW\Backend\PortfolioBackend\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll

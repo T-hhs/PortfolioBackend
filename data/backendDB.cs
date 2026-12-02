@@ -1,10 +1,11 @@
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
 
 
 
 
-public class backendDB : DbContext
+public class backendDB : IdentityDbContext<User>
 {
     public backendDB(DbContextOptions<backendDB> options) : base(options)
     {}

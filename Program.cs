@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi;
 using PortfolioBackend.Features.Blogs;
@@ -11,6 +12,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddOpenApi();
 builder.Services.AddValidation();
 
+builder.Services.AddAuthentication();
+builder.Services.AddAuthorization();
 
 
 var connectionString =
@@ -28,7 +31,19 @@ builder.Services.AddSwaggerGen(c =>
     c.SwaggerDoc("v1", new OpenApiInfo { Title = "API", Version = "v1" });
 });
 
+builder.Services.AddIdentityApiEndpoints<User>()
+    .AddRoles<IdentityRole>()
+    .AddEntityFrameworkStores<backendDB>();
+
+builder.Services.AddAuthorizationBuilder()
+    .AddPolicy("CanEdit", policy => policy.RequireRole("Editor", "Admin"));
+
+
 var app = builder.Build();
+
+app.UseHttpsRedirection();
+app.UseAuthentication();
+app.UseAuthorization();
 
 if (app.Environment.IsDevelopment())
 {
@@ -41,8 +56,11 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
+app.MapGroup("/auth").MapIdentityApi<User>();
 app.MapAllBlogEndpoints();
 app.MapAllProjectEndpoints();
+
+await DbSeeder.SeedAsync(app.Services);
 
 app.Run();
 

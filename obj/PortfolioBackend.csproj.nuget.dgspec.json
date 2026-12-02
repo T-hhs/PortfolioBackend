@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\PortfolioBackend.csproj": {}
+    "C:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\PortfolioBackend.csproj": {}
   },
   "projects": {
-    "c:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\PortfolioBackend.csproj": {
+    "C:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\PortfolioBackend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\PortfolioBackend.csproj",
+        "projectUniqueName": "C:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\PortfolioBackend.csproj",
         "projectName": "PortfolioBackend",
-        "projectPath": "c:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\PortfolioBackend.csproj",
+        "projectPath": "C:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\PortfolioBackend.csproj",
         "packagesPath": "C:\\Users\\tijke\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\obj\\",
+        "outputPath": "C:\\Users\\tijke\\OneDrive\\Documents\\HBO-ICT\\SE3\\WPFW\\Backend\\PortfolioBackend\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\tijke\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -46,6 +46,10 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[10.0.12, )"
