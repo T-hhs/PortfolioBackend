@@ -3,6 +3,15 @@ using System.ComponentModel.DataAnnotations;
 namespace PortfolioBackend.Features.Projects.CreateProject;
 public sealed class CreateProjectRequest
 {
+
+    public CreateProjectRequest(string title, string description, string gitLink, string category)
+    {
+        Title = title;
+        Description = description;
+        GitLink = gitLink;
+        Category = category;
+    }
+
     [Required, StringLength(50, MinimumLength = 3)]
     public string Title {get; init;} = string.Empty;
 
